@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "低电量生活OS",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "低电量",
+    "每日承诺",
+    "多巴胺菜单",
+    "状态记录"
+  ],
+  "summary": "按电量只承诺三件小事，多巴胺菜单回血",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

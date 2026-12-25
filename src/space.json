@@ -1,0 +1,8 @@
+{
+  "description": "按电量切换三件承诺最小第一步多巴胺菜单",
+  "entry": "client/dist/index.html",
+  "name": "低电量生活OS",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "low-battery-os"
+}
